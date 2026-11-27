@@ -1,0 +1,5 @@
+Успішна компіляція.
+/mnt/data/ready_labs/Олійник_Святослав/lab13/task1.cpp: In function ‘int main()’:
+/mnt/data/ready_labs/Олійник_Святослав/lab13/task1.cpp:23:89: warning: variable ‘adj’ set but not used [-Wunused-but-set-variable]
+   23 | keep=new bool[R]{};int k=0;for(int i=0;i<R;i++){int sum=0,mn=a[i*C],mx=mn;bool all=true,adj=false;for(int j=0;j<C;j++){int x=a[i*C+j];sum+=x;if(x<mn)mn=x;if(x>mx)mx=x;if(x<-5||x>5)all=false;if(j&&x==a[i*C+j-1])adj=true;}bool take=false;
+      |                                                                                         ^~~
